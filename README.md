@@ -1,101 +1,105 @@
-<!--
-  CYBERPUNK PROFILE README
-  Replace YOUR_USERNAME with your GitHub username.
--->
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=ACCESS%20GRANTED&fontSize=55&fontColor=00FF9C&stroke=00FF9C&animation=fadeIn&color=0:050505,100:101820" width="100%"/>
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Frontend+Developer;Cybersecurity+Student;Web+Application+Penetration+Testing;Think+Like+An+Attacker.+Build+Like+A+Developer." />
+ <div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&text=ROOT%20ACCESS&fontSize=65&fontColor=00FF41&stroke=00FF41&animation=fadeIn&color=0:000000,100:071A0C"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Courier+New&weight=bold&size=20&pause=900&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+Initializing+System...;%3E+Frontend+Developer;%3E+Cybersecurity+Student;%3E+Web+Application+Penetration+Testing;%3E+Access+Granted_"/>
 <br/>
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF41?style=for-the-badge&labelColor=050505"/>
+<img src="https://img.shields.io/badge/SECURITY-RESEARCH-00D9FF?style=for-the-badge&labelColor=050505"/>
+<img src="https://img.shields.io/badge/MODE-DEVELOPER-FF3131?style=for-the-badge&labelColor=050505"/>
 </div>
 
 ⸻
 
-01 // WHOAMI
+<h2 align="center"><code>01 / IDENTIFICATION</code></h2>
+┌──[root@developer]─[~/profile]
+└──╼ $ cat identity.txt
+[+] Identity       : Developer
+[+] Role           : Frontend Developer
+[+] Field          : Cybersecurity
+[+] Specialty      : Web Application Security
+[+] Interest       : Penetration Testing
+[+] Status         : Learning & Building
 
-┌──(developer㉿github)-[~]
-└─$ whoami
-Frontend Developer
-Cybersecurity Student
-Web Application Security Enthusiast
+► Building modern web interfaces.
 
-I’m a developer passionate about building modern web experiences and exploring the world of cybersecurity.
+► Exploring web application security.
 
-My interests lie at the intersection of development and security, where I focus on understanding how web applications work and how to make them more secure.
+► Learning how vulnerabilities work.
 
-Current Focus:
-
-* Frontend Development
-* Web Application Penetration Testing
-* API Security
-* Vulnerability Assessment
-* Continuous Learning
+► Turning knowledge into practical skills.
 
 ⸻
 
-02 // TECH_STACK
+<h2 align="center"><code>02 / TECHNICAL ARSENAL</code></h2>
 
-DEVELOPMENT
+[ FRONTEND DEVELOPMENT ]
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,git,github,vscode" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind"/>
 </p>
 
-CYBERSECURITY
+[ CYBERSECURITY & ENVIRONMENT ]
 
-<p>
-<img src="https://skillicons.dev/icons?i=linux,bash,kali" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=linux,kali,bash,git,github,vscode"/>
 </p>
 
-SECURITY TOOLKIT
+[ SECURITY TOOLKIT ]
 
-Burp Suite OWASP Top 10 Web Security API Testing
-
-⸻
-
-03 // CURRENT_MISSION
-
-mission:
-  primary:
-    - Master Frontend Development
-    - Understand Web Application Security
-    - Improve Penetration Testing Skills
-  exploring:
-    - OWASP Top 10
-    - API Security
-    - Authentication & Authorization
-    - Web Vulnerability Research
-  philosophy: "Learn. Build. Test. Secure."
+[01] Burp Suite
+[02] OWASP Top 10
+[03] Web Application Testing
+[04] API Security
+[05] Vulnerability Assessment
 
 ⸻
 
-04 // GITHUB_ANALYTICS
+<h2 align="center"><code>03 / ACTIVE OPERATIONS</code></h2>
+current_operations:
+  - Frontend Development
+  - Web Application Security
+  - Authorized Penetration Testing
+  - API Security Research
+  - Continuous Learning
+learning:
+  - JavaScript
+  - OWASP Top 10
+  - Authentication Security
+  - Access Control
+  - Web Vulnerability Analysis
+objective: "Build. Analyze. Secure."
 
+⸻
+
+<h2 align="center"><code>04 / GITHUB INTELLIGENCE</code></h2>
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=00FF9C&icon_color=00FF9C&text_color=FFFFFF" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=00FF9C&text_color=FFFFFF" width="41%"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=050505&title_color=00FF41&icon_color=00D9FF&text_color=FFFFFF"/>
+<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=050505&title_color=00FF41&text_color=FFFFFF"/>
 </div>
 
 ⸻
 
-05 // CONTRIBUTION_GRAPH
-
+<h2 align="center"><code>05 / ACTIVITY MONITOR</code></h2>
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=050505&color=00FF9C&line=00FF9C&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=050505&color=00FF41&line=00FF41&point=00D9FF&area=true&hide_border=true"/>
 </div>
 
 ⸻
 
-06 // CONNECT
-
+<h2 align="center"><code>06 / CONNECTION ESTABLISHED</code></h2>
 <div align="center">
 <a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GITHUB-00FF9C?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/GITHUB-00FF41?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
-[ SYSTEM STATUS: ONLINE ]
-[ SECURITY LEVEL: LEARNING ]
-[ DEVELOPER MODE: ACTIVE ]
+╔══════════════════════════════════╗
+║       SYSTEM INFORMATION         ║
+╠══════════════════════════════════╣
+║  USER       : DEVELOPER          ║
+║  STATUS     : ACTIVE             ║
+║  ACCESS     : AUTHORIZED         ║
+║  MISSION    : NEVER STOP LEARNING║
+╚══════════════════════════════════╝
 
-“Code is built to work. Security is built to make it last.”
+“Think deeper. Code smarter. Secure everything.”
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,100:00FF9C&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,100:000000&height=110&section=footer"/>
 </div>
