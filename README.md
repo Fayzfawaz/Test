@@ -1,99 +1,47 @@
  <div align="center">
 
-FAYEZ@ROOT:~$
+Fayez Fawaz
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=19&pause=1000&color=00FF41&center=true&vCenter=true&width=550&lines=Frontend+Developer;Cybersecurity+Student;Web+Application+Penetration+Testing;System+Initialized..."/>
+Frontend Developer | Cybersecurity Student
 
- SYSTEM ONLINE   ACCESS GRANTED 
-
+<img src="https://img.shields.io/badge/Frontend-Developer-3178C6?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cybersecurity-Student-00A86B?style=flat-square&logo=kalilinux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Web-Penetration_Testing-8A2BE2?style=flat-square&logo=owasp&logoColor=white"/>
 </div>
 
 ⸻
 
-01. WHOAMI
+About Me
 
-┌──(fayez㉿kali)-[~]
-└─$ whoami
-Fayez
-Frontend Developer
-Cybersecurity Student
-Web Application Security Enthusiast
+I’m a Frontend Developer and Cybersecurity Student interested in web application security and penetration testing.
 
-Exploring the intersection of development and cybersecurity.
+My Skills
 
-* Building modern web interfaces.
-* Learning web application security.
-* Studying penetration testing.
-* Exploring vulnerabilities and security mechanisms.
+Frontend Development
 
-⸻
+* HTML
+* CSS
 
-02. TECHNICAL SKILLS
+Cybersecurity
 
-[ FRONTEND DEVELOPMENT ]
+* Web Application Penetration Testing
+
+Tools & Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind"/>
+<img src="https://skillicons.dev/icons?i=html,css,linux,kali,git,github"/>
 </p>
 
-[ CYBERSECURITY & TOOLS ]
-
-<p>
-<img src="https://skillicons.dev/icons?i=linux,kali,bash,git,github,vscode"/>
-</p>
-
-[ SECURITY KNOWLEDGE ]
-
-> Web Application Security
-> OWASP Top 10
-> Burp Suite
-> API Security
-> Vulnerability Assessment
-> Authorized Penetration Testing
-
-⸻
-
-03. CURRENT OBJECTIVES
-
-developer: Fayez
-currently_learning:
-  - JavaScript
-  - Web Security
-  - API Security
-  - Penetration Testing
-interests:
-  - Frontend Development
-  - Cybersecurity
-  - Vulnerability Research
-mindset: "Learn | Build | Test | Secure"
-
-⸻
-
-04. GITHUB STATISTICS
+GitHub
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Fayezfawaz&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00D9FF&text_color=FFFFFF"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fayezfawaz&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=FFFFFF"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Fayezfawaz&show_icons=true&hide_border=true&theme=transparent&title_color=2563EB&icon_color=0D9488&text_color=64748B"/>
 </div>
 
 ⸻
 
-05. CONNECT
-
-<p align="left">
-<a href="https://github.com/Fayezfawaz">
-<img src="https://img.shields.io/badge/GitHub-Fayezfawaz-00FF41?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-</p>
-
-⸻
-
 <div align="center">
-[ SYSTEM STATUS : ONLINE ]
-[ USER          : FAYEZ   ]
-[ ACCESS        : GRANTED ]
-[ NEXT MISSION  : UNKNOWN ]
 
-“Think like an attacker. Build like an engineer.”
+Always learning. Always building.
 
 </div>
